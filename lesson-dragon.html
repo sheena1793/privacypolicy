@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Origami Dragon — Origami Dojo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+            <polygon points="18,2 34,18 18,34 2,18" fill="#e8f4f0" stroke="#2d8c6e" stroke-width="1.5"/>
+            <polygon points="18,2 34,18 18,18" fill="#2d8c6e"/>
+            <polygon points="2,18 18,18 18,34" fill="#5ab99a"/>
+          </svg>
+        </span>
+        <span class="logo-text">Origami Dojo</span>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="index.html#lessons" class="nav-link">Lessons</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="lesson-hero" style="background: linear-gradient(135deg, #f0ecff 0%, #e0d4ff 100%);">
+    <div class="lesson-hero-inner">
+      <p class="breadcrumb"><a href="index.html">Home</a> › <a href="index.html#lessons">Lessons</a> › Dragon</p>
+      <h1 class="lesson-title">Origami Dragon</h1>
+      <p style="color:var(--ink-light); font-size:1rem;">A complex and dramatic model with wings, horns, and a sweeping tail. A true showpiece.</p>
+      <div class="lesson-meta">
+        <span class="badge advanced">Advanced</span>
+        <span class="meta-item">28 steps</span>
+        <span class="meta-item">~60 minutes</span>
+        <span class="meta-item">Large square sheet</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="lesson-content">
+
+    <div class="supplies-box">
+      <h3>What You Need</h3>
+      <ul class="supplies-list">
+        <li>One large square (30×30 cm minimum; larger is easier)</li>
+        <li>Thin but strong paper (kami, foil-backed, or washi)</li>
+        <li>Bone folder for sharp creases</li>
+        <li>Patience and experience with intermediate models first</li>
+      </ul>
+    </div>
+
+    <div class="legend">
+      <h4>Advanced Technique Reminder</h4>
+      <div class="legend-items">
+        <div class="legend-item">
+          <div class="legend-symbol">
+            <svg viewBox="0 0 32 18" width="32" height="18">
+              <line x1="2" y1="9" x2="30" y2="9" stroke="#7c3aed" stroke-width="2" stroke-dasharray="5,3"/>
+            </svg>
+          </div>
+          <span>Valley fold (toward you)</span>
+        </div>
+        <div class="legend-item">
+          <div class="legend-symbol">
+            <svg viewBox="0 0 32 18" width="32" height="18">
+              <line x1="2" y1="9" x2="30" y2="9" stroke="#4a1a8c" stroke-width="2" stroke-dasharray="8,2,2,2"/>
+            </svg>
+          </div>
+          <span>Mountain fold (away from you)</span>
+        </div>
+        <div class="legend-item">
+          <div class="legend-symbol">
+            <svg viewBox="0 0 32 18" width="32" height="18">
+              <path d="M4 9 Q10 2 20 9 Q26 14 28 9" stroke="#7c3aed" stroke-width="1.5" fill="none"/>
+              <polygon points="28,9 24,6 24,12" fill="#7c3aed"/>
+            </svg>
+          </div>
+          <span>Inside reverse fold</span>
+        </div>
+        <div class="legend-item">
+          <div class="legend-symbol">
+            <svg viewBox="0 0 32 18" width="32" height="18">
+              <path d="M4 9 Q10 16 20 9 Q26 4 28 9" stroke="#4a1a8c" stroke-width="1.5" fill="none"/>
+              <polygon points="28,9 24,12 24,6" fill="#4a1a8c"/>
+            </svg>
+          </div>
+          <span>Outside reverse fold</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="steps-header">
+      <h2>Step-by-Step Instructions</h2>
+      <span class="step-counter" id="stepCounter">Step 1 of 28</span>
+    </div>
+
+    <div class="progress-bar-wrap">
+      <div class="progress-bar-fill" id="progressFill" style="width:3.57%"></div>
+    </div>
+
+    <!-- Steps 1-4: Base -->
+    <div class="step-card active-step">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background:linear-gradient(135deg,#f0ecff,#e0d4ff);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <rect x="10" y="10" width="120" height="120" fill="#e0d4ff" stroke="#7c3aed" stroke-width="1.5"/>
+            <line x1="10" y1="10" x2="130" y2="130" stroke="#7c3aed" stroke-width="1" stroke-dasharray="4,3" opacity="0.6"/>
+            <line x1="130" y1="10" x2="10" y2="130" stroke="#7c3aed" stroke-width="1" stroke-dasharray="4,3" opacity="0.6"/>
+            <line x1="70" y1="10" x2="70" y2="130" stroke="#7c3aed" stroke-width="1" stroke-dasharray="4,3" opacity="0.4"/>
+            <line x1="10" y1="70" x2="130" y2="70" stroke="#7c3aed" stroke-width="1" stroke-dasharray="4,3" opacity="0.4"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">1</div>
+          <h3>Pre-crease the Paper (Both Diagonals + Both Axes)</h3>
+          <p>Start with your square <strong>white side up</strong>. Fold and unfold along both diagonals (corner to corner), then fold and unfold both axis lines (edge to edge). You'll have 4 crease lines making a starburst pattern. These are essential guides.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background:linear-gradient(135deg,#f0ecff,#e0d4ff);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- square base with kite folds -->
+            <polygon points="70,15 115,60 70,105 25,60" fill="#a775fa" opacity="0.8" stroke="#7c3aed" stroke-width="1.5"/>
+            <line x1="70" y1="15" x2="25" y2="60" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <line x1="70" y1="15" x2="115" y2="60" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <!-- folded flap -->
+            <polygon points="70,15 48,38 70,60 92,38" fill="#7c3aed" opacity="0.5"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">2</div>
+          <h3>Form the Bird Base</h3>
+          <p>Collapse the paper into a <strong>Preliminary Base</strong> (same as the crane, step 5). Then perform <strong>kite folds on both front and back</strong>, fold the top triangle down, unfold, then do the petal fold on front and back. This gives you the Bird Base — the same starting point as the crane.</p>
+          <div class="step-tip">If you've made the crane, this is familiar territory. The dragon diverges from here.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background:linear-gradient(135deg,#f0ecff,#e0d4ff);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- bird base, now folding differently -->
+            <polygon points="70,15 95,55 70,95 45,55" fill="#a775fa" stroke="#7c3aed" stroke-width="1.5"/>
+            <!-- wings opened differently -->
+            <polygon points="45,55 10,30 70,55" fill="#c4a0ff" opacity="0.7"/>
+            <polygon points="95,55 130,30 70,55" fill="#c4a0ff" opacity="0.7"/>
+            <!-- fold the top flap down along the center -->
+            <line x1="45" y1="55" x2="95" y2="55" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <path d="M70 15 Q70 40 70 55" stroke="#f5c842" stroke-width="1.5" fill="none"/>
+            <polygon points="70,55 65,42 75,42" fill="#f5c842"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">3</div>
+          <h3>Orient the Bird Base with Open Points Down</h3>
+          <p>Rotate the bird base so the <strong>two long points face downward</strong> and the two split flaps (wings) open to the left and right. The single top point will become the dragon's head/neck. The bottom split becomes the body structure.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background:linear-gradient(135deg,#f0ecff,#e0d4ff);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- squash folding the wing flaps -->
+            <polygon points="70,70 40,40 70,55 100,40" fill="#a775fa" stroke="#7c3aed" stroke-width="1.5"/>
+            <polygon points="40,40 10,55 40,70 70,55" fill="#c4a0ff" opacity="0.8"/>
+            <line x1="40" y1="40" x2="40" y2="70" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <path d="M40 40 Q25 48 40 55" stroke="#f5c842" stroke-width="1.5" fill="none"/>
+            <polygon points="40,55 35,46 44,45" fill="#f5c842"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">4</div>
+          <h3>Squash Fold the Wing Flaps</h3>
+          <p>Take one of the side wing flaps and <strong>squash fold it open</strong> symmetrically: open the flap like a book, then push down and flatten so both layers lie flat on either side of the center crease. Repeat on the other wing. These become the wing structure.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background:linear-gradient(135deg,#f0ecff,#e0d4ff);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <polygon points="70,15 100,55 70,95 40,55" fill="#a775fa" stroke="#7c3aed" stroke-width="1.5"/>
+            <!-- petal fold lines on squashed wing -->
+            <polygon points="40,55 70,15 70,55" fill="#9055f7" opacity="0.6"/>
+            <line x1="40" y1="55" x2="70" y2="25" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <line x1="40" y1="55" x2="70" y2="85" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="5,3"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">5</div>
+          <h3>Petal Fold the Wings</h3>
+          <p>On each squashed wing, perform a <strong>petal fold</strong>: bring the left and right edges of the squashed flap in to the center crease, crease well, unfold, then lift the bottom tip upward while the sides open and collapse flat. Do this on both wings. The wings now have a pointed diamond shape.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background:linear-gradient(135deg,#f0ecff,#e0d4ff);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- wings spreading -->
+            <polygon points="70,50 40,20 30,55 70,50" fill="#c4a0ff"/>
+            <polygon points="70,50 100,20 110,55 70,50" fill="#c4a0ff"/>
+            <polygon points="30,55 70,50 70,100 40,80" fill="#a775fa"/>
+            <polygon points="110,55 70,50 70,100 100,80" fill="#9055f7"/>
+            <!-- head/tail points -->
+            <line x1="70" y1="15" x2="70" y2="50" stroke="#7c3aed" stroke-width="3"/>
+            <line x1="70" y1="100" x2="70" y2="130" stroke="#7c3aed" stroke-width="3"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">6</div>
+          <h3>Spread the Wing Layers Apart</h3>
+          <p>Gently <strong>spread the upper layers of each wing apart</strong> by pulling them upward and outward. The wings should fan open with multiple layers. Press flat and shape into wide triangular wings pointing diagonally upward. Crease the new wing edges firmly.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background:linear-gradient(135deg,#f0ecff,#e0d4ff);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- dragon body with 4 legs concept -->
+            <polygon points="70,20 95,60 70,100 45,60" fill="#7c3aed" opacity="0.8"/>
+            <!-- legs: 4 small points at sides -->
+            <polygon points="45,60 15,45 40,65" fill="#a775fa"/>
+            <polygon points="95,60 125,45 100,65" fill="#a775fa"/>
+            <polygon points="45,60 15,80 40,70" fill="#9055f7"/>
+            <polygon points="95,60 125,80 100,70" fill="#9055f7"/>
+            <text x="70" y="120" text-anchor="middle" fill="#7c3aed" font-size="8">narrow the body</text>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">7</div>
+          <h3>Narrow the Body (Inside Reverse Folds)</h3>
+          <p>The body is too wide. Perform <strong>inside reverse folds on the lower body section</strong> to narrow it: fold the body edges inward, crease, unfold, then push the excess paper inside. Do this on both sides. The body should now be slender with the wings attached higher up.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background:linear-gradient(135deg,#f0ecff,#e0d4ff);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- legs being shaped -->
+            <polygon points="70,40 95,70 70,100 45,70" fill="#7c3aed" opacity="0.8"/>
+            <!-- front legs -->
+            <polygon points="45,65 20,50 38,72" fill="#9055f7"/>
+            <polygon points="95,65 120,50 102,72" fill="#9055f7"/>
+            <!-- claws suggestion -->
+            <line x1="20" y1="50" x2="10" y2="44" stroke="#7c3aed" stroke-width="1.5"/>
+            <line x1="20" y1="50" x2="12" y2="56" stroke="#7c3aed" stroke-width="1.5"/>
+            <line x1="120" y1="50" x2="130" y2="44" stroke="#7c3aed" stroke-width="1.5"/>
+            <line x1="120" y1="50" x2="128" y2="56" stroke="#7c3aed" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">8</div>
+          <h3>Shape the Front Legs with Reverse Folds</h3>
+          <p>The two bottom corner flaps become the front legs. Use <strong>outside reverse folds</strong> to angle each leg downward and forward. Then <strong>inside reverse fold the tips</strong> to create clawed feet — fold the tip of each leg back up slightly, crease, then reverse fold it so the claws point forward.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background:linear-gradient(135deg,#f0ecff,#e0d4ff);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- tail shaping -->
+            <polygon points="70,30 90,70 70,110 50,70" fill="#7c3aed" opacity="0.8"/>
+            <!-- tail getting curved -->
+            <path d="M70 110 Q80 120 75 130 Q65 138 60 130" stroke="#7c3aed" stroke-width="4" stroke-linecap="round" fill="none"/>
+            <line x1="70" y1="108" x2="70" y2="112" stroke="#f5c842" stroke-width="1.5"/>
+            <text x="70" y="125" text-anchor="middle" fill="#7c3aed" font-size="8" opacity="0.7">tail point</text>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">9</div>
+          <h3>Shape the Tail</h3>
+          <p>The bottom long point is the tail. Use a series of <strong>small mountain and valley folds</strong> to create a curved, segmented tail. Alternate folding slightly left and right every centimeter or so, creating a zigzag that, when released, curves gracefully. End with an inside reverse fold at the very tip for a pointed tail end.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background:linear-gradient(135deg,#f0ecff,#e0d4ff);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- neck/head being shaped -->
+            <polygon points="70,30 85,60 70,80 55,60" fill="#7c3aed" opacity="0.8"/>
+            <!-- neck going up, curved -->
+            <path d="M70 30 Q65 18 70 10" stroke="#7c3aed" stroke-width="5" stroke-linecap="round" fill="none"/>
+            <!-- head box -->
+            <rect x="60" y="5" width="20" height="14" rx="3" fill="#9055f7" stroke="#7c3aed" stroke-width="1"/>
+            <!-- horns -->
+            <line x1="65" y1="5" x2="60" y2="−5" stroke="#7c3aed" stroke-width="1.5"/>
+            <line x1="75" y1="5" x2="80" y2="−5" stroke="#7c3aed" stroke-width="1.5"/>
+            <line x1="65" y1="5" x2="60" y2="-2" stroke="#4a1a8c" stroke-width="2"/>
+            <line x1="75" y1="5" x2="80" y2="-2" stroke="#4a1a8c" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">10</div>
+          <h3>Shape the Neck and Head</h3>
+          <p>The top long point becomes the head and neck. Use an <strong>outside reverse fold</strong> about one-third down to angle the neck forward and upward from the body. Then <strong>squash fold the very tip</strong> to flatten it into a wider head shape. Fold small triangular "horns" upward on either side of the head using inside reverse folds.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background:linear-gradient(135deg,#f0ecff,#e0d4ff);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- open mouth suggestion -->
+            <rect x="55" y="18" width="30" height="14" rx="3" fill="#9055f7" stroke="#7c3aed" stroke-width="1"/>
+            <!-- jaw opening -->
+            <polygon points="55,32 85,32 70,42" fill="#c4a0ff" stroke="#7c3aed" stroke-width="1"/>
+            <line x1="55" y1="32" x2="85" y2="32" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4,3"/>
+            <!-- teeth -->
+            <polygon points="60,32 63,38 57,38" fill="white"/>
+            <polygon points="68,32 71,38 65,38" fill="white"/>
+            <polygon points="76,32 79,38 73,38" fill="white"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">11</div>
+          <h3>Open the Mouth</h3>
+          <p>To create the dragon's open jaw: find the bottom edge of the head area and carefully <strong>valley fold the lower jaw downward</strong>, opening it about 30–45°. Inside the jaw, fold small white triangular points upward to suggest teeth. You can also fold the upper lip slightly down over the lower jaw for more drama.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background:linear-gradient(135deg,#f0ecff,#e0d4ff);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- wing shaping - adding definition -->
+            <polygon points="70,50 35,15 15,50 45,65" fill="#a775fa" stroke="#7c3aed" stroke-width="1"/>
+            <polygon points="70,50 105,15 125,50 95,65" fill="#a775fa" stroke="#7c3aed" stroke-width="1"/>
+            <!-- fold lines on wings for definition -->
+            <line x1="35" y1="15" x2="45" y2="65" stroke="#7c3aed" stroke-width="1" stroke-dasharray="3,2"/>
+            <line x1="25" y1="32" x2="45" y2="60" stroke="#7c3aed" stroke-width="1" stroke-dasharray="3,2" opacity="0.5"/>
+            <line x1="105" y1="15" x2="95" y2="65" stroke="#7c3aed" stroke-width="1" stroke-dasharray="3,2"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">12</div>
+          <h3>Add Wing Definition</h3>
+          <p>The wings benefit from additional shaping. Add <strong>narrow valley folds running lengthwise</strong> down each wing to create "membrane ridges" — like the bones of bat wings. Fold each ridge toward you, then let it spring back slightly for a 3D rippled wing effect.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background:linear-gradient(135deg,#f0ecff,#e0d4ff);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- back legs shaping -->
+            <polygon points="55,80 70,65 85,80 70,100" fill="#7c3aed" opacity="0.8"/>
+            <!-- hind legs -->
+            <polygon points="55,80 25,90 45,82" fill="#9055f7"/>
+            <polygon points="85,80 115,90 95,82" fill="#9055f7"/>
+            <!-- claws on hind legs -->
+            <line x1="25" y1="90" x2="18" y2="96" stroke="#7c3aed" stroke-width="1.5"/>
+            <line x1="25" y1="90" x2="20" y2="83" stroke="#7c3aed" stroke-width="1.5"/>
+            <line x1="115" y1="90" x2="122" y2="96" stroke="#7c3aed" stroke-width="1.5"/>
+            <line x1="115" y1="90" x2="120" y2="83" stroke="#7c3aed" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">13</div>
+          <h3>Shape the Hind Legs</h3>
+          <p>The remaining lower-body flaps form the hind legs. Use <strong>outside reverse folds</strong> to angle them backward and downward (opposite direction from the front legs). Then add <strong>inside reverse folds at the tips</strong> for hind claws. The hind legs should balance the model so it can stand.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Steps 14-20: Details -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background:linear-gradient(135deg,#f0ecff,#e0d4ff);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- dorsal spines on back -->
+            <path d="M70 30 Q72 50 70 80" stroke="#7c3aed" stroke-width="4" stroke-linecap="round" fill="none"/>
+            <!-- spines poking up -->
+            <polygon points="70,35 65,28 72,30" fill="#9055f7"/>
+            <polygon points="70,45 64,38 72,40" fill="#9055f7"/>
+            <polygon points="70,55 65,48 72,50" fill="#9055f7"/>
+            <polygon points="70,65 65,58 72,60" fill="#9055f7"/>
+            <polygon points="70,75 65,68 72,70" fill="#9055f7"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">14</div>
+          <h3>Add Dorsal Spines Along the Back</h3>
+          <p>Along the dragon's back ridge, use a series of <strong>small outside reverse folds</strong> to create dorsal spines. Every 1–1.5 cm, pinch a tiny point upward from the back edge and fold it away from you, then reverse it outward. These small spines add a lot of drama and authenticity.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background:linear-gradient(135deg,#f0ecff,#e0d4ff);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- curl the tail more -->
+            <path d="M70 50 Q85 65 90 80 Q92 95 80 105 Q68 112 60 105 Q52 97 58 88" stroke="#7c3aed" stroke-width="5" stroke-linecap="round" fill="none"/>
+            <!-- tip of tail curled -->
+            <path d="M58 88 Q54 82 60 78 Q66 74 68 80" stroke="#7c3aed" stroke-width="3" stroke-linecap="round" fill="none"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">15</div>
+          <h3>Curl and Refine the Tail</h3>
+          <p>Wrap the tail around a pencil or your finger to <strong>add a natural curl</strong>. A dragon's tail sweeping in a graceful S-curve looks much more dynamic than a straight tail. Work the paper slowly to avoid tearing. The tip can be curled into a tight spiral or left with a point.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background:linear-gradient(135deg,#f0ecff,#e0d4ff);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- adjusting and posing -->
+            <polygon points="70,20 55,55 70,90 85,55" fill="#7c3aed" opacity="0.8"/>
+            <!-- wings spread up -->
+            <polygon points="55,50 15,20 40,60" fill="#a775fa"/>
+            <polygon points="85,50 125,20 100,60" fill="#a775fa"/>
+            <!-- tail swept back -->
+            <path d="M70 90 Q90 100 95 115" stroke="#7c3aed" stroke-width="4" fill="none"/>
+            <!-- head up -->
+            <path d="M70 20 Q65 10 68 4" stroke="#7c3aed" stroke-width="4" fill="none"/>
+            <circle cx="68" cy="4" r="5" fill="#9055f7" stroke="#7c3aed" stroke-width="1"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">16</div>
+          <h3>Overall Body Posing</h3>
+          <p>Step back and look at the dragon as a whole. Gently <strong>adjust the angles of the head, wings, legs, and tail</strong> until you're happy with the pose. Dragons look best with the wings spread high, the head raised, the legs set for landing or attacking, and the tail curled dramatically behind.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background:linear-gradient(135deg,#f0ecff,#e0d4ff);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- roundout the body -->
+            <ellipse cx="70" cy="65" rx="22" ry="35" fill="#7c3aed" opacity="0.8" stroke="#4a1a8c" stroke-width="1.5"/>
+            <!-- arrows showing rounding -->
+            <path d="M48 55 Q35 65 48 75" stroke="#f5c842" stroke-width="1.5" fill="none"/>
+            <polygon points="48,75 42,67 50,65" fill="#f5c842"/>
+            <path d="M92 55 Q105 65 92 75" stroke="#f5c842" stroke-width="1.5" fill="none"/>
+            <polygon points="92,75 98,67 90,65" fill="#f5c842"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">17</div>
+          <h3>Round the Body</h3>
+          <p>The dragon's body should be slightly <strong>rounded in cross-section</strong>, not flat. Gently curve the paper so the sides bow outward slightly — almost like inflating the body. This gives the dragon a much more three-dimensional, powerful appearance.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background:linear-gradient(135deg,#f0ecff,#e0d4ff);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- chest/breast area -->
+            <path d="M50 55 Q70 45 90 55 Q95 65 90 75 Q70 80 50 75 Q45 65 50 55Z" fill="#a775fa" stroke="#7c3aed" stroke-width="1"/>
+            <!-- color contrast fold on chest -->
+            <path d="M55 58 Q70 50 85 58 Q88 65 85 72 Q70 76 55 72 Q52 65 55 58Z" fill="#c4a0ff" stroke="#9055f7" stroke-width="0.8"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">18</div>
+          <h3>Define the Chest / Underbelly</h3>
+          <p>Fold a <strong>narrow pleat along the chest/belly</strong> to create a lighter-colored underbelly panel (if using two-tone paper) or simply a visible fold line that defines the chest from the back. This adds a nice anatomical detail.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background:linear-gradient(135deg,#f0ecff,#e0d4ff);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- wing tips details -->
+            <polygon points="40,60 10,25 25,60" fill="#a775fa" stroke="#7c3aed" stroke-width="1"/>
+            <!-- folding wing tip to a point -->
+            <polygon points="10,25 20,15 25,28" fill="#9055f7" opacity="0.8"/>
+            <line x1="10" y1="25" x2="20" y2="15" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4,3"/>
+            <!-- arrow -->
+            <path d="M15 32 Q12 25 18 20" stroke="#f5c842" stroke-width="1.5" fill="none"/>
+            <polygon points="18,20 14,26 20,25" fill="#f5c842"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">19</div>
+          <h3>Refine the Wing Tips</h3>
+          <p>The tips of the wings can be sharpened with a final <strong>inside or outside reverse fold</strong> at the very end of each wing tip. This creates a sharper, more dramatic wing point. Also consider adding a small <strong>valley fold crease</strong> along the trailing edge of each wing for a thin, elegant membrane look.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background:linear-gradient(135deg,#f0ecff,#e0d4ff);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- eye detail on head -->
+            <rect x="55" y="10" width="30" height="18" rx="4" fill="#9055f7" stroke="#7c3aed" stroke-width="1.5"/>
+            <!-- eyes -->
+            <ellipse cx="64" cy="19" rx="4" ry="5" fill="#f0ecff" stroke="#7c3aed" stroke-width="1"/>
+            <ellipse cx="76" cy="19" rx="4" ry="5" fill="#f0ecff" stroke="#7c3aed" stroke-width="1"/>
+            <circle cx="64" cy="19" r="2" fill="#1a1a2e"/>
+            <circle cx="76" cy="19" r="2" fill="#1a1a2e"/>
+            <circle cx="65" cy="18" r="0.8" fill="white"/>
+            <circle cx="77" cy="18" r="0.8" fill="white"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">20</div>
+          <h3>Add Eye Details</h3>
+          <p>Use a <strong>black marker or pen</strong> to draw fierce eyes on the head. Slit pupils look very dragon-like. You can also add small nostril dots near the snout. If you have a second color of paper, you could cut tiny circular pupils and glue them on for a 3D effect.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Final shaping steps -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background:linear-gradient(135deg,#f0ecff,#e0d4ff);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- bend between wings and body -->
+            <path d="M40 55 Q70 45 100 55" stroke="#7c3aed" stroke-width="3" fill="none"/>
+            <!-- wing root -->
+            <polygon points="40,55 20,35 45,52" fill="#a775fa" opacity="0.7"/>
+            <polygon points="100,55 120,35 95,52" fill="#a775fa" opacity="0.7"/>
+            <!-- crease lines at wing root -->
+            <line x1="40" y1="55" x2="48" y2="48" stroke="#f5c842" stroke-width="1.5" stroke-dasharray="3,2"/>
+            <line x1="100" y1="55" x2="92" y2="48" stroke="#f5c842" stroke-width="1.5" stroke-dasharray="3,2"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">21</div>
+          <h3>Strengthen the Wing Roots</h3>
+          <p>The joint where each wing meets the body is a stress point. Add a <strong>narrow pleat fold</strong> at each wing root to reinforce this connection and give it a more structural, muscular look. This also helps the wings hold their position.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background:linear-gradient(135deg,#f0ecff,#e0d4ff);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- scale texture suggestion via parallel folds -->
+            <ellipse cx="70" cy="70" rx="30" ry="40" fill="#7c3aed" opacity="0.7"/>
+            <!-- scale lines -->
+            <path d="M50 50 Q70 45 90 50" stroke="#9055f7" stroke-width="0.8" fill="none"/>
+            <path d="M47 58 Q70 53 93 58" stroke="#9055f7" stroke-width="0.8" fill="none"/>
+            <path d="M45 66 Q70 61 95 66" stroke="#9055f7" stroke-width="0.8" fill="none"/>
+            <path d="M47 74 Q70 69 93 74" stroke="#9055f7" stroke-width="0.8" fill="none"/>
+            <path d="M50 82 Q70 77 90 82" stroke="#9055f7" stroke-width="0.8" fill="none"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">22</div>
+          <h3>Add Scale Texture (Optional)</h3>
+          <p>For an incredible level of detail, add scale texture by pressing a <strong>series of tiny diagonal pleat folds</strong> in overlapping rows across the body. Alternatively, emboss the paper with the back of a spoon to suggest scales without folding. This is purely optional but spectacular.</p>
+          <div class="step-tip">Tip: If using foil-backed paper, you can score and emboss without folding — the foil holds the impressions beautifully.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background:linear-gradient(135deg,#f0ecff,#e0d4ff);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- near complete dragon from above angle -->
+            <polygon points="70,25 55,60 70,100 85,60" fill="#7c3aed" opacity="0.9"/>
+            <polygon points="55,52 15,28 38,58" fill="#a775fa"/>
+            <polygon points="85,52 125,28 102,58" fill="#a775fa"/>
+            <polygon points="55,68 20,85 42,72" fill="#9055f7"/>
+            <polygon points="85,68 120,85 98,72" fill="#9055f7"/>
+            <path d="M70 100 Q85 115 80 128" stroke="#7c3aed" stroke-width="3" fill="none"/>
+            <path d="M70 25 Q65 15 67 8" stroke="#7c3aed" stroke-width="3" fill="none"/>
+            <circle cx="67" cy="8" r="6" fill="#9055f7" stroke="#7c3aed" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">23</div>
+          <h3>Symmetry Check</h3>
+          <p>View your dragon from above. <strong>Check that the wings, legs, and body are symmetrical</strong>. Any asymmetry is usually caused by uneven early folds. Gently correct any imbalances by re-folding or bending. This overhead view often reveals issues invisible from the side.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background:linear-gradient(135deg,#f0ecff,#e0d4ff);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- side profile final check -->
+            <polygon points="70,30 85,60 70,95 55,60" fill="#7c3aed" opacity="0.9"/>
+            <polygon points="55,55 15,35 42,62" fill="#a775fa"/>
+            <polygon points="85,55 125,35 98,62" fill="#a775fa"/>
+            <!-- legs landing position -->
+            <line x1="42" y1="62" x2="30" y2="80" stroke="#7c3aed" stroke-width="2"/>
+            <line x1="30" y1="80" x2="22" y2="88" stroke="#7c3aed" stroke-width="2"/>
+            <line x1="98" y1="62" x2="110" y2="80" stroke="#7c3aed" stroke-width="2"/>
+            <line x1="110" y1="80" x2="118" y2="88" stroke="#7c3aed" stroke-width="2"/>
+            <!-- tail -->
+            <path d="M70 95 Q90 108 88 120 Q82 130 75 122" stroke="#7c3aed" stroke-width="3" fill="none"/>
+            <!-- head raised -->
+            <path d="M70 30 Q62 18 65 10" stroke="#7c3aed" stroke-width="3" fill="none"/>
+            <polygon points="58,6 72,6 67,15 63,15" fill="#9055f7" stroke="#7c3aed" stroke-width="1"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">24</div>
+          <h3>Final Side-Profile Review</h3>
+          <p>From the side, the dragon should read clearly: <strong>raised head with horns, spread wings, four distinct legs with claws, a rounded body, and a curling tail</strong>. Adjust any of these elements now before calling it done.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background:linear-gradient(135deg,#f0ecff,#e0d4ff);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- front face view -->
+            <polygon points="70,20 50,55 55,80 70,90 85,80 90,55" fill="#7c3aed" opacity="0.9"/>
+            <!-- eyes -->
+            <ellipse cx="58" cy="42" rx="6" ry="7" fill="#c4a0ff" stroke="#4a1a8c" stroke-width="1"/>
+            <ellipse cx="82" cy="42" rx="6" ry="7" fill="#c4a0ff" stroke="#4a1a8c" stroke-width="1"/>
+            <ellipse cx="58" cy="42" rx="3" ry="5" fill="#1a1a2e"/>
+            <ellipse cx="82" cy="42" rx="3" ry="5" fill="#1a1a2e"/>
+            <circle cx="59" cy="40" r="1" fill="white"/>
+            <circle cx="83" cy="40" r="1" fill="white"/>
+            <!-- horns -->
+            <polygon points="52,28 44,10 58,25" fill="#9055f7"/>
+            <polygon points="88,28 96,10 82,25" fill="#9055f7"/>
+            <!-- open mouth -->
+            <path d="M55 72 Q70 80 85 72" stroke="#4a1a8c" stroke-width="1.5" fill="none"/>
+            <!-- nostrils -->
+            <circle cx="65" cy="60" r="2" fill="#4a1a8c"/>
+            <circle cx="75" cy="60" r="2" fill="#4a1a8c"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">25</div>
+          <h3>Face Details — Head-On View</h3>
+          <p>Viewed head-on, the dragon's face should be commanding. Make sure the <strong>horns angle outward and upward symmetrically</strong>, the eyes are level, the nostrils are placed between eyes and mouth, and the jaw is open the right amount. Adjust any of these with small pinch folds.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background:linear-gradient(135deg,#f0ecff,#e0d4ff);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- claw detail -->
+            <path d="M35 85 L28 78 L22 88 L28 80 L35 90" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round" fill="none"/>
+            <path d="M35 92 L25 90 L20 98 L26 92 L35 96" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round" fill="none"/>
+            <text x="70" y="118" text-anchor="middle" fill="#7c3aed" font-size="9">claw detail on each foot</text>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">26</div>
+          <h3>Refine the Claws</h3>
+          <p>Each foot should have <strong>3–4 distinct claw points</strong>. If any claws didn't form cleanly, use small inside reverse folds to create individual claw tips at each foot. The claws should curve slightly downward for a natural grasping look.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background:linear-gradient(135deg,#f0ecff,#e0d4ff);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- completed dragon 3/4 view -->
+            <polygon points="70,25 85,55 70,90 55,55" fill="#7c3aed" opacity="0.9"/>
+            <!-- wings angled back -->
+            <polygon points="55,50 12,22 42,58" fill="#a775fa"/>
+            <polygon points="85,50 118,22 98,58" fill="#9055f7"/>
+            <!-- hind legs balanced -->
+            <line x1="58" y1="72" x2="42" y2="90" stroke="#7c3aed" stroke-width="2.5"/>
+            <line x1="42" y1="90" x2="34" y2="99" stroke="#7c3aed" stroke-width="2"/>
+            <line x1="42" y1="90" x2="38" y2="100" stroke="#7c3aed" stroke-width="1.5"/>
+            <line x1="82" y1="72" x2="98" y2="90" stroke="#7c3aed" stroke-width="2.5"/>
+            <!-- curled tail -->
+            <path d="M70 90 Q88 105 85 120 Q80 132 70 126 Q62 120 65 112" stroke="#7c3aed" stroke-width="3" stroke-linecap="round" fill="none"/>
+            <!-- raised neck and head -->
+            <path d="M70 25 Q62 12 65 6" stroke="#7c3aed" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+            <polygon points="58,2 72,2 72,12 58,12" rx="3" fill="#9055f7" stroke="#4a1a8c" stroke-width="1"/>
+            <!-- horns -->
+            <line x1="61" y1="2" x2="55" y2="-6" stroke="#7c3aed" stroke-width="1.5"/>
+            <line x1="69" y1="2" x2="75" y2="-6" stroke="#7c3aed" stroke-width="1.5"/>
+            <!-- eyes on head -->
+            <circle cx="61" cy="7" r="2" fill="#c4a0ff"/>
+            <circle cx="69" cy="7" r="2" fill="#c4a0ff"/>
+            <!-- spines -->
+            <polygon points="70,30 66,24 73,26" fill="#a775fa"/>
+            <polygon points="70,42 66,36 73,38" fill="#a775fa"/>
+            <polygon points="70,54 66,48 73,50" fill="#a775fa"/>
+            <!-- sparkle -->
+            <circle cx="70" cy="70" r="48" fill="none" stroke="#f5c842" stroke-width="0.8" stroke-dasharray="3,5" opacity="0.4"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">27</div>
+          <h3>Final Overall Adjustments</h3>
+          <p>Take a step back and do one final survey of the entire model. <strong>Tweak wing angles, claw positions, tail curl, and head angle</strong> until the dragon has the exact personality and pose you want. Is it rearing up to attack? Landing with wings spread? Curled around a treasure? You decide.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background:linear-gradient(135deg,#f0ecff,#e0d4ff);">
+          <svg viewBox="0 0 140 160" fill="none">
+            <!-- final completed dragon with glory glow -->
+            <circle cx="70" cy="80" r="60" fill="none" stroke="#f5c842" stroke-width="1" stroke-dasharray="4,6" opacity="0.5"/>
+            <polygon points="70,25 85,55 70,90 55,55" fill="#7c3aed"/>
+            <polygon points="55,50 10,20 40,58" fill="#a775fa"/>
+            <polygon points="85,50 120,20 100,58" fill="#9055f7"/>
+            <line x1="58" y1="72" x2="40" y2="92" stroke="#7c3aed" stroke-width="3"/>
+            <line x1="82" y1="72" x2="100" y2="92" stroke="#7c3aed" stroke-width="3"/>
+            <path d="M70 90 Q88 108 82 125 Q74 135 65 128" stroke="#7c3aed" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+            <path d="M70 25 Q60 12 63 5" stroke="#7c3aed" stroke-width="4" stroke-linecap="round" fill="none"/>
+            <ellipse cx="63" cy="4" rx="8" ry="6" fill="#9055f7" stroke="#4a1a8c" stroke-width="1.5"/>
+            <polygon points="57,0 54,-8 61,-2" fill="#a775fa"/>
+            <polygon points="69,0 72,-8 65,-2" fill="#a775fa"/>
+            <!-- dorsal spines -->
+            <polygon points="70,32 66,26 73,28" fill="#c4a0ff"/>
+            <polygon points="70,44 66,38 73,40" fill="#c4a0ff"/>
+            <polygon points="70,56 66,50 73,52" fill="#c4a0ff"/>
+            <text x="70" y="152" text-anchor="middle" fill="#7c3aed" font-size="9" font-weight="bold">Your Dragon is Complete!</text>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">28</div>
+          <h3>Your Dragon is Complete!</h3>
+          <p>Congratulations! You have completed one of the most challenging and rewarding origami models. Your origami dragon features <strong>wings, horns, four clawed legs, dorsal spines, and a curling tail</strong> — all from a single sheet of paper with no cuts or glue. Display it proudly!</p>
+          <div class="step-tip">Photograph your dragon from multiple angles. Advanced folders often use methylcellulose paste to "stiffen" the paper into a permanent pose once the shaping is complete.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-nav">
+      <button class="step-nav-btn prev" id="prevBtn" disabled>← Previous</button>
+      <button class="step-nav-btn next" id="nextBtn">Next Step <span>→</span></button>
+    </div>
+
+    <div style="text-align:center; margin-top:48px;">
+      <a href="index.html#lessons" class="btn btn-secondary">← Back to All Lessons</a>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <svg width="24" height="24" viewBox="0 0 36 36" fill="none">
+          <polygon points="18,2 34,18 18,34 2,18" fill="#e8f4f0" stroke="#5ab99a" stroke-width="1.5"/>
+          <polygon points="18,2 34,18 18,18" fill="#5ab99a"/>
+          <polygon points="2,18 18,18 18,34" fill="#3da882"/>
+        </svg>
+        <span>Origami Dojo</span>
+      </div>
+      <p class="footer-copy">&copy; 2026 Origami Dojo. Fold freely.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

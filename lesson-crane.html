@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paper Crane — Origami Dojo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+            <polygon points="18,2 34,18 18,34 2,18" fill="#e8f4f0" stroke="#2d8c6e" stroke-width="1.5"/>
+            <polygon points="18,2 34,18 18,18" fill="#2d8c6e"/>
+            <polygon points="2,18 18,18 18,34" fill="#5ab99a"/>
+          </svg>
+        </span>
+        <span class="logo-text">Origami Dojo</span>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="index.html#lessons" class="nav-link">Lessons</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="lesson-hero">
+    <div class="lesson-hero-inner">
+      <p class="breadcrumb"><a href="index.html">Home</a> › <a href="index.html#lessons">Lessons</a> › Paper Crane</p>
+      <h1 class="lesson-title">Paper Crane</h1>
+      <p style="color:var(--ink-light); font-size:1rem;">折り鶴 (Orizuru) — the most iconic origami model, a symbol of peace and longevity.</p>
+      <div class="lesson-meta">
+        <span class="badge intermediate">Intermediate</span>
+        <span class="meta-item">12 steps</span>
+        <span class="meta-item">~20 minutes</span>
+        <span class="meta-item">One 15×15 cm square</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="lesson-content">
+
+    <div class="supplies-box">
+      <h3>What You Need</h3>
+      <ul class="supplies-list">
+        <li>One square sheet of paper (15×15 cm recommended)</li>
+        <li>A flat, hard surface</li>
+        <li>Clean, dry hands</li>
+        <li>Optional: bone folder for crisp creases</li>
+      </ul>
+    </div>
+
+    <div class="legend">
+      <h4>Folding Symbols Used</h4>
+      <div class="legend-items">
+        <div class="legend-item">
+          <div class="legend-symbol">
+            <svg viewBox="0 0 32 18" width="32" height="18">
+              <line x1="2" y1="9" x2="30" y2="9" stroke="#2d8c6e" stroke-width="2" stroke-dasharray="5,3"/>
+            </svg>
+          </div>
+          <span>Valley fold (fold toward you)</span>
+        </div>
+        <div class="legend-item">
+          <div class="legend-symbol">
+            <svg viewBox="0 0 32 18" width="32" height="18">
+              <line x1="2" y1="9" x2="30" y2="9" stroke="#1a6b52" stroke-width="2" stroke-dasharray="8,2,2,2"/>
+            </svg>
+          </div>
+          <span>Mountain fold (fold away from you)</span>
+        </div>
+        <div class="legend-item">
+          <div class="legend-symbol">
+            <svg viewBox="0 0 32 18" width="32" height="18">
+              <path d="M4 14 Q16 2 28 14" stroke="#f5c842" stroke-width="2" fill="none"/>
+              <polygon points="28,14 24,12 26,17" fill="#f5c842"/>
+            </svg>
+          </div>
+          <span>Direction of fold</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="steps-header">
+      <h2>Step-by-Step Instructions</h2>
+      <span class="step-counter" id="stepCounter">Step 1 of 12</span>
+    </div>
+
+    <div class="progress-bar-wrap">
+      <div class="progress-bar-fill" id="progressFill" style="width:8.33%"></div>
+    </div>
+
+    <!-- STEP 1 -->
+    <div class="step-card active-step">
+      <div class="step-card-inner">
+        <div class="step-diagram">
+          <svg viewBox="0 0 140 140" fill="none">
+            <rect x="10" y="10" width="120" height="120" fill="#c8e9de" stroke="#2d8c6e" stroke-width="1.5"/>
+            <text x="70" y="78" text-anchor="middle" fill="#2d8c6e" font-size="11" font-weight="600">colored side up</text>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">1</div>
+          <h3>Start Colored Side Up</h3>
+          <p>Place your square paper on a flat surface with the <strong>colored side facing up</strong>. If using plain paper, either side works. Rotate it so it looks like a diamond (corner pointing toward you).</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 2 -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram">
+          <svg viewBox="0 0 140 140" fill="none">
+            <polygon points="70,10 130,70 70,130 10,70" fill="#c8e9de" stroke="#2d8c6e" stroke-width="1.5"/>
+            <line x1="10" y1="70" x2="130" y2="70" stroke="#2d8c6e" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <path d="M70 130 Q50 100 70 70" stroke="#f5c842" stroke-width="1.5" fill="none"/>
+            <polygon points="70,70 65,82 75,82" fill="#f5c842"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">2</div>
+          <h3>Fold in Half (Valley Fold)</h3>
+          <p>Bring the <strong>bottom corner up</strong> to meet the top corner. The paper forms a triangle. Crease firmly along the horizontal center line, then unfold.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 3 -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram">
+          <svg viewBox="0 0 140 140" fill="none">
+            <polygon points="70,10 130,70 70,130 10,70" fill="#c8e9de" stroke="#2d8c6e" stroke-width="1.5"/>
+            <line x1="70" y1="10" x2="70" y2="130" stroke="#2d8c6e" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <line x1="10" y1="70" x2="130" y2="70" stroke="#a0c8ba" stroke-width="1" stroke-dasharray="4,3"/>
+            <path d="M130 70 Q100 50 70 70" stroke="#f5c842" stroke-width="1.5" fill="none"/>
+            <polygon points="70,70 82,65 82,75" fill="#f5c842"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">3</div>
+          <h3>Fold in Half the Other Way</h3>
+          <p>Now fold the <strong>right corner over to meet the left corner</strong>. Crease firmly along the vertical center line, then unfold. You now have two perpendicular crease lines forming an X.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 4 -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram">
+          <svg viewBox="0 0 140 140" fill="none">
+            <polygon points="70,10 130,70 70,130 10,70" fill="#c8e9de" stroke="#2d8c6e" stroke-width="1.5"/>
+            <line x1="10" y1="70" x2="130" y2="70" stroke="#a0c8ba" stroke-width="1" stroke-dasharray="4,3"/>
+            <line x1="70" y1="10" x2="70" y2="130" stroke="#a0c8ba" stroke-width="1" stroke-dasharray="4,3"/>
+            <line x1="10" y1="70" x2="70" y2="130" stroke="#2d8c6e" stroke-width="1.5" stroke-dasharray="8,2,2,2"/>
+            <line x1="130" y1="70" x2="70" y2="130" stroke="#2d8c6e" stroke-width="1.5" stroke-dasharray="8,2,2,2"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">4</div>
+          <h3>Add Diagonal Creases (Mountain Folds)</h3>
+          <p>Flip the paper over. Fold the <strong>left corner to meet the right corner</strong> (mountain fold away from you), crease, and unfold. Then fold <strong>top to bottom</strong>, crease, and unfold. You now have 4 crease lines — two valley, two mountain.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 5 -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- preliminary base / square base -->
+            <polygon points="70,20 110,60 70,100 30,60" fill="#5ab99a" opacity="0.7"/>
+            <polygon points="70,20 110,60 70,60" fill="#2d8c6e"/>
+            <polygon points="70,20 30,60 70,60" fill="#3da882"/>
+            <line x1="70" y1="20" x2="70" y2="100" stroke="#1a6b52" stroke-width="1"/>
+            <text x="70" y="118" text-anchor="middle" fill="#2d8c6e" font-size="10">Square base</text>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">5</div>
+          <h3>Collapse into a Square Base</h3>
+          <p>Hold the paper with the <strong>colored side down</strong>. Push the left and right sides inward while bringing the top point down to meet the bottom point. The four corners should meet, forming a <strong>square base</strong> (also called the preliminary base). Flatten it neatly.</p>
+          <div class="step-tip">Tip: The two valley fold creases become the outside edges; the mountain folds pop inward.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 6 -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram">
+          <svg viewBox="0 0 140 140" fill="none">
+            <polygon points="70,20 110,60 70,100 30,60" fill="#5ab99a" opacity="0.7"/>
+            <!-- kite fold lines -->
+            <line x1="70" y1="20" x2="30" y2="60" stroke="#2d8c6e" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <line x1="70" y1="20" x2="110" y2="60" stroke="#2d8c6e" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <!-- folded flap -->
+            <polygon points="70,20 50,40 70,60 90,40" fill="#2d8c6e" opacity="0.5"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">6</div>
+          <h3>Kite Fold Both Layers</h3>
+          <p>With the open end at the bottom, fold the <strong>left and right edges of the top layer</strong> inward to meet the center crease line. This creates a "kite" shape. Crease well. Repeat on the back side.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 7 -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- petal fold suggestion -->
+            <polygon points="70,20 90,60 70,100 50,60" fill="#3da882"/>
+            <polygon points="70,20 90,60 70,70 50,60" fill="#2d8c6e"/>
+            <!-- fold up flap -->
+            <polygon points="50,100 70,70 90,100" fill="#5ab99a" opacity="0.7"/>
+            <path d="M50 100 Q70 60 90 100" stroke="#f5c842" stroke-width="1.5" fill="none"/>
+            <polygon points="70,70 65,82 75,82" fill="#f5c842"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">7</div>
+          <h3>Fold Top Flap Down, Then Up (Petal Fold)</h3>
+          <p>Fold the <strong>top triangular flap down</strong> over the kite folds. Crease well. Then unfold it back. Now <strong>lift the bottom point</strong> of the top layer upward, opening the sides outward in what's called a <strong>petal fold</strong>. Flatten into a long narrow diamond. Repeat on the back.</p>
+          <div class="step-tip">Tip: This is the trickiest step. Work slowly, using your thumbs to open the pocket from inside.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 8 -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- bird base -->
+            <polygon points="70,15 95,55 70,95 45,55" fill="#3da882"/>
+            <line x1="70" y1="15" x2="70" y2="95" stroke="#1a6b52" stroke-width="1"/>
+            <!-- wings -->
+            <polygon points="45,55 10,35 70,55" fill="#5ab99a" opacity="0.8"/>
+            <polygon points="95,55 130,35 70,55" fill="#5ab99a" opacity="0.8"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">8</div>
+          <h3>You Have a Bird Base</h3>
+          <p>After the petal folds on both sides you have a <strong>bird base</strong> — a diamond shape with four points. Two of the points are solid (head and tail) and two are split (wings). Orient it with the split points at the left and right.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 9 -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram">
+          <svg viewBox="0 0 140 140" fill="none">
+            <polygon points="70,15 95,55 70,95 45,55" fill="#3da882"/>
+            <!-- fold bottom points up -->
+            <line x1="45" y1="55" x2="95" y2="55" stroke="#2d8c6e" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <path d="M45 95 Q45 55 70 55" stroke="#f5c842" stroke-width="1.5" fill="none"/>
+            <path d="M95 95 Q95 55 70 55" stroke="#f5c842" stroke-width="1.5" fill="none"/>
+            <polygon points="68,55 72,55 70,42" fill="#f5c842"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">9</div>
+          <h3>Fold Bottom Points Up</h3>
+          <p>Fold the <strong>two lower flaps upward</strong> along the horizontal center. These become the neck and tail. On the front layer, fold the left flap up; on the back layer, fold the right flap up. They should form two long points extending upward at angles.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 10 -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- crane outline emerging -->
+            <polygon points="70,80 55,60 45,95" fill="#5ab99a"/>
+            <polygon points="70,80 85,60 95,95" fill="#3da882"/>
+            <polygon points="55,60 70,80 85,60 70,40" fill="#2d8c6e"/>
+            <!-- head fold indicator -->
+            <line x1="55" y1="32" x2="70" y2="50" stroke="#2d8c6e" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <path d="M60 25 Q55 35 55 40" stroke="#f5c842" stroke-width="1.5" fill="none"/>
+            <circle cx="52" cy="28" r="4" fill="#1a6b52"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">10</div>
+          <h3>Inside Reverse Fold the Head</h3>
+          <p>Take one of the two long points (it will become the head). About <strong>one-third from the tip</strong>, perform an <strong>inside reverse fold</strong>: open the point slightly, push the tip inward (reversing the crease), and close it back. This creates the crane's beak.</p>
+          <div class="step-tip">Tip: Pre-crease the fold angle before doing the reverse fold to make it easier.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 11 -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- wings spread -->
+            <polygon points="70,70 40,55 20,75 70,85" fill="#5ab99a"/>
+            <polygon points="70,70 100,55 120,75 70,85" fill="#3da882"/>
+            <polygon points="40,55 70,70 100,55 70,30" fill="#2d8c6e"/>
+            <!-- tail -->
+            <polygon points="70,85 60,115 80,115" fill="#1a6b52"/>
+            <!-- beak -->
+            <line x1="40" y1="30" x2="25" y2="20" stroke="#2d8c6e" stroke-width="2"/>
+            <circle cx="22" cy="18" r="3" fill="#1a6b52"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">11</div>
+          <h3>Pull Wings Apart Gently</h3>
+          <p>Hold the crane at the <strong>base of the neck and tail</strong>. Gently pull the two wing tips outward in opposite directions. The body will puff up and the wings will spread wide. Pull evenly and slowly.</p>
+          <div class="step-tip">Tip: Don't pull too hard or the body crease lines will tear. Gentle, steady pressure works best.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 12 -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram">
+          <svg viewBox="0 0 140 140" fill="none">
+            <polygon points="70,30 110,80 70,70 30,80" fill="#2d8c6e" opacity="0.9"/>
+            <polygon points="30,80 70,70 45,110" fill="#5ab99a"/>
+            <polygon points="110,80 70,70 95,110" fill="#3da882"/>
+            <polygon points="70,70 63,100 77,100" fill="#1a6b52"/>
+            <polygon points="70,30 82,52 70,48 58,52" fill="#3da882"/>
+            <circle cx="85" cy="49" r="4" fill="#1a6b52"/>
+            <!-- glow/sparkle -->
+            <circle cx="70" cy="75" r="40" fill="none" stroke="#f5c842" stroke-width="1" stroke-dasharray="3,4" opacity="0.5"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">12</div>
+          <h3>Your Crane is Complete!</h3>
+          <p>Adjust the wings and body shape until you're happy with it. A well-folded crane has symmetrical wings and a nicely rounded body. According to Japanese legend, folding <strong>1,000 cranes (senbazuru)</strong> grants a wish!</p>
+          <div class="step-tip">Share your crane! Try folding with different paper sizes and colors — smaller cranes (7.5 cm) look beautiful strung together.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- NAV BUTTONS -->
+    <div class="step-nav">
+      <button class="step-nav-btn prev" id="prevBtn" disabled>← Previous</button>
+      <button class="step-nav-btn next" id="nextBtn">Next Step <span>→</span></button>
+    </div>
+
+    <!-- Back to lessons -->
+    <div style="text-align:center; margin-top:48px;">
+      <a href="index.html#lessons" class="btn btn-secondary">← Back to All Lessons</a>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <svg width="24" height="24" viewBox="0 0 36 36" fill="none">
+          <polygon points="18,2 34,18 18,34 2,18" fill="#e8f4f0" stroke="#5ab99a" stroke-width="1.5"/>
+          <polygon points="18,2 34,18 18,18" fill="#5ab99a"/>
+          <polygon points="2,18 18,18 18,34" fill="#3da882"/>
+        </svg>
+        <span>Origami Dojo</span>
+      </div>
+      <p class="footer-copy">&copy; 2026 Origami Dojo. Fold freely.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lotus Flower — Origami Dojo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+            <polygon points="18,2 34,18 18,34 2,18" fill="#e8f4f0" stroke="#2d8c6e" stroke-width="1.5"/>
+            <polygon points="18,2 34,18 18,18" fill="#2d8c6e"/>
+            <polygon points="2,18 18,18 18,34" fill="#5ab99a"/>
+          </svg>
+        </span>
+        <span class="logo-text">Origami Dojo</span>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="index.html#lessons" class="nav-link">Lessons</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="lesson-hero" style="background: linear-gradient(135deg, #fde8ef 0%, #f7cede 100%);">
+    <div class="lesson-hero-inner">
+      <p class="breadcrumb"><a href="index.html">Home</a> › <a href="index.html#lessons">Lessons</a> › Lotus Flower</p>
+      <h1 class="lesson-title">Lotus Flower</h1>
+      <p style="color:var(--ink-light); font-size:1rem;">A beautiful blooming flower with layered petals — a symbol of purity and enlightenment.</p>
+      <div class="lesson-meta">
+        <span class="badge intermediate">Intermediate</span>
+        <span class="meta-item">14 steps</span>
+        <span class="meta-item">~25 minutes</span>
+        <span class="meta-item">One square sheet</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="lesson-content">
+
+    <div class="supplies-box">
+      <h3>What You Need</h3>
+      <ul class="supplies-list">
+        <li>One square sheet (pink, white, or red recommended)</li>
+        <li>A flat, hard surface</li>
+        <li>Patience — there are many repetitive folds!</li>
+        <li>Optional: bone folder for crisp creases</li>
+      </ul>
+    </div>
+
+    <div class="steps-header">
+      <h2>Step-by-Step Instructions</h2>
+      <span class="step-counter" id="stepCounter">Step 1 of 14</span>
+    </div>
+
+    <div class="progress-bar-wrap">
+      <div class="progress-bar-fill" id="progressFill" style="width:7.14%"></div>
+    </div>
+
+    <!-- STEP 1 -->
+    <div class="step-card active-step">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background: linear-gradient(135deg,#fde8ef,#f7cede);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <rect x="10" y="10" width="120" height="120" fill="#f5c8dc" stroke="#c45e8a" stroke-width="1.5"/>
+            <line x1="70" y1="10" x2="70" y2="130" stroke="#c45e8a" stroke-width="1" stroke-dasharray="4,3" opacity="0.5"/>
+            <line x1="10" y1="70" x2="130" y2="70" stroke="#c45e8a" stroke-width="1" stroke-dasharray="4,3" opacity="0.5"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">1</div>
+          <h3>Start Colored Side Down, Make Crease Lines</h3>
+          <p>Place your square with the <strong>colored side facing down</strong> (white side up). Fold it in half horizontally, crease, and unfold. Fold in half vertically, crease, and unfold. You now have a cross (+) crease through the center.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 2 -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background: linear-gradient(135deg,#fde8ef,#f7cede);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <rect x="10" y="10" width="120" height="120" fill="#f5c8dc" stroke="#c45e8a" stroke-width="1.5"/>
+            <!-- 4 corners folded to center -->
+            <polygon points="10,10 70,10 70,70 10,70" fill="#e8779f" opacity="0.7"/>
+            <polygon points="70,10 130,10 130,70 70,70" fill="#e8779f" opacity="0.7"/>
+            <polygon points="10,70 70,70 70,130 10,130" fill="#e8779f" opacity="0.7"/>
+            <polygon points="70,70 130,70 130,130 70,130" fill="#e8779f" opacity="0.7"/>
+            <!-- fold lines -->
+            <line x1="10" y1="10" x2="70" y2="70" stroke="#c45e8a" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <line x1="130" y1="10" x2="70" y2="70" stroke="#c45e8a" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <line x1="10" y1="130" x2="70" y2="70" stroke="#c45e8a" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <line x1="130" y1="130" x2="70" y2="70" stroke="#c45e8a" stroke-width="1.5" stroke-dasharray="5,3"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">2</div>
+          <h3>Fold All Four Corners to the Center</h3>
+          <p>Fold each of the <strong>four corners into the center point</strong> of the paper. All four should meet exactly at the center. Crease each fold well. You now have a smaller square.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 3 -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background: linear-gradient(135deg,#fde8ef,#f7cede);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- smaller square with corners again folded -->
+            <rect x="25" y="25" width="90" height="90" fill="#e8779f" stroke="#c45e8a" stroke-width="1.5"/>
+            <!-- second round of corners -->
+            <polygon points="25,25 70,25 70,70 25,70" fill="#d45880" opacity="0.7"/>
+            <polygon points="70,25 115,25 115,70 70,70" fill="#d45880" opacity="0.7"/>
+            <polygon points="25,70 70,70 70,115 25,115" fill="#d45880" opacity="0.7"/>
+            <polygon points="70,70 115,70 115,115 70,115" fill="#d45880" opacity="0.7"/>
+            <line x1="25" y1="25" x2="70" y2="70" stroke="#c45e8a" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <line x1="115" y1="25" x2="70" y2="70" stroke="#c45e8a" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <line x1="25" y1="115" x2="70" y2="70" stroke="#c45e8a" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <line x1="115" y1="115" x2="70" y2="70" stroke="#c45e8a" stroke-width="1.5" stroke-dasharray="5,3"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">3</div>
+          <h3>Fold All Four Corners to the Center Again</h3>
+          <p>Repeat the previous step on the smaller square: fold all <strong>four new corners into the center</strong> again. You now have an even smaller square with 8 layers at each corner.</p>
+          <div class="step-tip">Tip: Each fold should be very crisp. Press down firmly and run your fingernail along the edge.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 4 -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background: linear-gradient(135deg,#fde8ef,#f7cede);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <rect x="40" y="40" width="60" height="60" fill="#c83870" stroke="#a02555" stroke-width="1.5"/>
+            <text x="70" y="73" text-anchor="middle" fill="white" font-size="8" font-weight="600">flip over</text>
+            <path d="M105 30 Q120 35 105 45" stroke="#c45e8a" stroke-width="1.5" fill="none" stroke-dasharray="3,2"/>
+            <polygon points="105,45 102,37 110,38" fill="#c45e8a"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">4</div>
+          <h3>Flip the Square Over</h3>
+          <p><strong>Flip the entire square over</strong> so the flat side with no loose flaps is facing up. You should see a plain-colored square (the back of the folds).</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 5 -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background: linear-gradient(135deg,#fde8ef,#f7cede);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <rect x="40" y="40" width="60" height="60" fill="#c83870" stroke="#a02555" stroke-width="1.5"/>
+            <!-- 3rd round of corners to center -->
+            <polygon points="40,40 70,40 70,70 40,70" fill="#e8779f" opacity="0.8"/>
+            <polygon points="70,40 100,40 100,70 70,70" fill="#e8779f" opacity="0.8"/>
+            <polygon points="40,70 70,70 70,100 40,100" fill="#e8779f" opacity="0.8"/>
+            <polygon points="70,70 100,70 100,100 70,100" fill="#e8779f" opacity="0.8"/>
+            <line x1="40" y1="40" x2="70" y2="70" stroke="#f5c842" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <line x1="100" y1="40" x2="70" y2="70" stroke="#f5c842" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <line x1="40" y1="100" x2="70" y2="70" stroke="#f5c842" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <line x1="100" y1="100" x2="70" y2="70" stroke="#f5c842" stroke-width="1.5" stroke-dasharray="5,3"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">5</div>
+          <h3>Fold All Four Corners to Center (Third Time)</h3>
+          <p>Once more, fold all <strong>four corners into the center</strong>. This is the third and final time. The square is now very small. Crease firmly.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 6 -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background: linear-gradient(135deg,#fde8ef,#f7cede);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- small square, now pulling back corners -->
+            <rect x="48" y="48" width="44" height="44" fill="#d45880" stroke="#a02555" stroke-width="1.5"/>
+            <!-- petal being pulled out -->
+            <path d="M48 48 Q30 28 20 40 Q30 55 48 70" fill="#f5c8dc" stroke="#c45e8a" stroke-width="1"/>
+            <path d="M92 48 Q110 28 120 40 Q110 55 92 70" fill="#f5c8dc" stroke="#c45e8a" stroke-width="1"/>
+            <!-- arrows -->
+            <path d="M48 48 Q35 38 25 42" stroke="#f5c842" stroke-width="1.5" fill="none"/>
+            <polygon points="25,42 33,38 30,46" fill="#f5c842"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">6</div>
+          <h3>Pull Out the Hidden Petal Flaps (Back)</h3>
+          <p>Now for the magic! Turn the model over. Each corner of the square has a triangular flap tucked underneath. <strong>Pull out each corner flap</strong> by reaching underneath and pulling the tip outward and upward. These become the four back petals of the lotus. Do all four corners.</p>
+          <div class="step-tip">Tip: Slip your fingernail under each corner and ease the paper outward. They should fold back gracefully.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 7 -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background: linear-gradient(135deg,#fde8ef,#f7cede);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- 4 back petals spread out, small square in center -->
+            <polygon points="70,70 40,40 70,48 100,40" fill="#f5c8dc" stroke="#c45e8a" stroke-width="1"/>
+            <polygon points="70,70 100,40 92,70 100,100" fill="#f5c8dc" stroke="#c45e8a" stroke-width="1"/>
+            <polygon points="70,70 100,100 70,92 40,100" fill="#f5c8dc" stroke="#c45e8a" stroke-width="1"/>
+            <polygon points="70,70 40,100 48,70 40,40" fill="#f5c8dc" stroke="#c45e8a" stroke-width="1"/>
+            <!-- center -->
+            <rect x="48" y="48" width="44" height="44" fill="#d45880" stroke="#a02555" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">7</div>
+          <h3>Four Back Petals Revealed</h3>
+          <p>You should now have <strong>four flat petals fanning out from the corners</strong> with a square in the center. These will be the lower (back) layer of petals. Arrange them so they're evenly spaced — about 90° apart.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 8 -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background: linear-gradient(135deg,#fde8ef,#f7cede);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- pulling out middle layer petals from sides of center square -->
+            <polygon points="70,70 40,40 70,48 100,40" fill="#f5c8dc" stroke="#c45e8a" stroke-width="1"/>
+            <polygon points="70,70 100,40 92,70 100,100" fill="#f5c8dc" stroke="#c45e8a" stroke-width="1"/>
+            <polygon points="70,70 100,100 70,92 40,100" fill="#f5c8dc" stroke="#c45e8a" stroke-width="1"/>
+            <polygon points="70,70 40,100 48,70 40,40" fill="#f5c8dc" stroke="#c45e8a" stroke-width="1"/>
+            <rect x="48" y="48" width="44" height="44" fill="#d45880" stroke="#a02555" stroke-width="1.5"/>
+            <!-- new petals being pulled from middle of each side -->
+            <path d="M48 70 Q30 65 22 70 Q30 75 48 72" fill="#e8779f" stroke="#c45e8a" stroke-width="1"/>
+            <path d="M92 70 Q110 65 118 70 Q110 75 92 72" fill="#e8779f" stroke="#c45e8a" stroke-width="1"/>
+            <path d="M48 70 Q30 65 22 70" stroke="#f5c842" stroke-width="1.5" fill="none"/>
+            <polygon points="22,70 30,65 32,73" fill="#f5c842"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">8</div>
+          <h3>Pull Out the Middle Layer Petals</h3>
+          <p>There are still hidden flaps inside the center square on each of the four sides. Find the edge of each side's inner flap and <strong>pull it outward</strong>. These form the middle layer of petals — four more, positioned between the corner petals. Pull all four out.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 9 -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background: linear-gradient(135deg,#fde8ef,#f7cede);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- 8 petals -->
+            <polygon points="70,70 40,40 62,60 70,48 78,60 100,40" fill="#f5c8dc" stroke="#c45e8a" stroke-width="0.5"/>
+            <polygon points="70,70 100,40 80,62 92,70 80,78 100,100" fill="#f5c8dc" stroke="#c45e8a" stroke-width="0.5"/>
+            <polygon points="70,70 100,100 78,80 70,92 62,80 40,100" fill="#f5c8dc" stroke="#c45e8a" stroke-width="0.5"/>
+            <polygon points="70,70 40,100 60,78 48,70 60,62 40,40" fill="#f5c8dc" stroke="#c45e8a" stroke-width="0.5"/>
+            <!-- tight center -->
+            <circle cx="70" cy="70" r="15" fill="#d45880" stroke="#a02555" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">9</div>
+          <h3>Eight Petals Visible</h3>
+          <p>Now there are <strong>8 petals radiating outward</strong> — four from the corners and four from the sides. The center square should be fairly small now. All the petals should lie flat. If any are uneven, adjust them by pulling or tucking slightly.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 10 -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background: linear-gradient(135deg,#fde8ef,#f7cede);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- 8 petals with innermost petals being pulled -->
+            <polygon points="70,70 40,40 62,60 70,48 78,60 100,40" fill="#f5c8dc" stroke="#c45e8a" stroke-width="0.5"/>
+            <polygon points="70,70 100,40 80,62 92,70 80,78 100,100" fill="#f5c8dc" stroke="#c45e8a" stroke-width="0.5"/>
+            <polygon points="70,70 100,100 78,80 70,92 62,80 40,100" fill="#f5c8dc" stroke="#c45e8a" stroke-width="0.5"/>
+            <polygon points="70,70 40,100 60,78 48,70 60,62 40,40" fill="#f5c8dc" stroke="#c45e8a" stroke-width="0.5"/>
+            <!-- center inner petals being pulled -->
+            <circle cx="70" cy="70" r="15" fill="#d45880" stroke="#a02555" stroke-width="1.5"/>
+            <!-- arrows showing pulling inner flaps -->
+            <path d="M70 55 Q70 62 70 60" stroke="#f5c842" stroke-width="1.5" fill="none"/>
+            <polygon points="70,60 66,68 74,68" fill="#f5c842" opacity="0.8"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">10</div>
+          <h3>Pull the Inner Flaps for the Top Petals</h3>
+          <p>Look closely at the center square — there are still more hidden triangular flaps. <strong>Gently pull each inner flap upward and outward</strong> to create the innermost (shortest) layer of petals. These will stand slightly upright, forming the center of the bloom.</p>
+          <div class="step-tip">Tip: Use the tip of a pen or pencil to help open the tightly folded inner flaps if your fingers are too big.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 11 -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background: linear-gradient(135deg,#fde8ef,#f7cede);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- flat lotus from above -->
+            <!-- outer petals -->
+            <ellipse cx="70" cy="32" rx="10" ry="18" fill="#f5c8dc" stroke="#c45e8a" stroke-width="0.8"/>
+            <ellipse cx="70" cy="32" rx="10" ry="18" fill="#f5c8dc" stroke="#c45e8a" stroke-width="0.8" transform="rotate(45,70,70)"/>
+            <ellipse cx="70" cy="32" rx="10" ry="18" fill="#f5c8dc" stroke="#c45e8a" stroke-width="0.8" transform="rotate(90,70,70)"/>
+            <ellipse cx="70" cy="32" rx="10" ry="18" fill="#f5c8dc" stroke="#c45e8a" stroke-width="0.8" transform="rotate(135,70,70)"/>
+            <ellipse cx="70" cy="32" rx="10" ry="18" fill="#f5c8dc" stroke="#c45e8a" stroke-width="0.8" transform="rotate(180,70,70)"/>
+            <ellipse cx="70" cy="32" rx="10" ry="18" fill="#f5c8dc" stroke="#c45e8a" stroke-width="0.8" transform="rotate(225,70,70)"/>
+            <ellipse cx="70" cy="32" rx="10" ry="18" fill="#f5c8dc" stroke="#c45e8a" stroke-width="0.8" transform="rotate(270,70,70)"/>
+            <ellipse cx="70" cy="32" rx="10" ry="18" fill="#f5c8dc" stroke="#c45e8a" stroke-width="0.8" transform="rotate(315,70,70)"/>
+            <!-- center -->
+            <circle cx="70" cy="70" r="16" fill="#f5c842" stroke="#c4a020" stroke-width="1"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">11</div>
+          <h3>Lotus Blooming — Adjust the Petals</h3>
+          <p>The lotus is taking shape! You should now have <strong>multiple concentric rings of petals</strong>. Gently curve the outer petals downward and the inner petals upward to give the flower its characteristic shape. Work slowly and symmetrically.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 12 -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background: linear-gradient(135deg,#fde8ef,#f7cede);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- side view of lotus 3D shape -->
+            <ellipse cx="70" cy="95" rx="55" ry="10" fill="#f5c8dc" opacity="0.5"/>
+            <!-- outer petals curving down -->
+            <path d="M15,85 Q25,95 40,90 Q55,85 70,82 Q85,85 100,90 Q115,95 125,85" fill="#f5c8dc" stroke="#c45e8a" stroke-width="1"/>
+            <!-- middle petals -->
+            <path d="M30,78 Q45,72 70,68 Q95,72 110,78" fill="#e8779f" stroke="#c45e8a" stroke-width="1"/>
+            <!-- inner petals upright -->
+            <path d="M50,68 Q60,55 70,50 Q80,55 90,68" fill="#d45880" stroke="#a02555" stroke-width="1"/>
+            <!-- center stamen -->
+            <ellipse cx="70" cy="62" rx="12" ry="8" fill="#f5c842" stroke="#c4a020" stroke-width="1"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">12</div>
+          <h3>Shape the 3D Form</h3>
+          <p>View your lotus from the side. The <strong>outer petals should curve downward</strong>, the middle petals angle outward at about 45°, and the inner petals stand upright or lean slightly inward. Use both thumbs to gently curl each petal into shape.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 13 -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background: linear-gradient(135deg,#fde8ef,#f7cede);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- bottom view - fold corners down to create base -->
+            <rect x="40" y="90" width="60" height="40" rx="4" fill="#c83870" stroke="#a02555" stroke-width="1.5"/>
+            <polygon points="40,90 70,90 40,115" fill="#a02555" opacity="0.5"/>
+            <polygon points="100,90 70,90 100,115" fill="#a02555" opacity="0.5"/>
+            <text x="70" y="78" text-anchor="middle" fill="#c45e8a" font-size="9">bottom of lotus</text>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">13</div>
+          <h3>Create a Stable Base (Optional)</h3>
+          <p>Turn the lotus over and look at the bottom. To help it sit flat and stable, you can gently <strong>fold the protruding corner flaps underneath</strong> and tuck them in. This gives the lotus a cleaner, flatter base so it can sit upright.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 14 -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background: linear-gradient(135deg,#fde8ef,#f7cede);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- completed lotus from above -->
+            <ellipse cx="70" cy="32" rx="10" ry="18" fill="#f5c8dc" stroke="#c45e8a" stroke-width="0.8"/>
+            <ellipse cx="70" cy="32" rx="10" ry="18" fill="#e8779f" stroke="#c45e8a" stroke-width="0.8" transform="rotate(22.5,70,70)"/>
+            <ellipse cx="70" cy="32" rx="10" ry="18" fill="#f5c8dc" stroke="#c45e8a" stroke-width="0.8" transform="rotate(45,70,70)"/>
+            <ellipse cx="70" cy="32" rx="10" ry="18" fill="#e8779f" stroke="#c45e8a" stroke-width="0.8" transform="rotate(67.5,70,70)"/>
+            <ellipse cx="70" cy="32" rx="10" ry="18" fill="#f5c8dc" stroke="#c45e8a" stroke-width="0.8" transform="rotate(90,70,70)"/>
+            <ellipse cx="70" cy="32" rx="10" ry="18" fill="#e8779f" stroke="#c45e8a" stroke-width="0.8" transform="rotate(112.5,70,70)"/>
+            <ellipse cx="70" cy="32" rx="10" ry="18" fill="#f5c8dc" stroke="#c45e8a" stroke-width="0.8" transform="rotate(135,70,70)"/>
+            <ellipse cx="70" cy="32" rx="10" ry="18" fill="#e8779f" stroke="#c45e8a" stroke-width="0.8" transform="rotate(157.5,70,70)"/>
+            <ellipse cx="70" cy="32" rx="10" ry="18" fill="#f5c8dc" stroke="#c45e8a" stroke-width="0.8" transform="rotate(180,70,70)"/>
+            <ellipse cx="70" cy="32" rx="10" ry="18" fill="#e8779f" stroke="#c45e8a" stroke-width="0.8" transform="rotate(202.5,70,70)"/>
+            <ellipse cx="70" cy="32" rx="10" ry="18" fill="#f5c8dc" stroke="#c45e8a" stroke-width="0.8" transform="rotate(225,70,70)"/>
+            <ellipse cx="70" cy="32" rx="10" ry="18" fill="#e8779f" stroke="#c45e8a" stroke-width="0.8" transform="rotate(247.5,70,70)"/>
+            <ellipse cx="70" cy="32" rx="10" ry="18" fill="#f5c8dc" stroke="#c45e8a" stroke-width="0.8" transform="rotate(270,70,70)"/>
+            <ellipse cx="70" cy="32" rx="10" ry="18" fill="#e8779f" stroke="#c45e8a" stroke-width="0.8" transform="rotate(292.5,70,70)"/>
+            <ellipse cx="70" cy="32" rx="10" ry="18" fill="#f5c8dc" stroke="#c45e8a" stroke-width="0.8" transform="rotate(315,70,70)"/>
+            <ellipse cx="70" cy="32" rx="10" ry="18" fill="#e8779f" stroke="#c45e8a" stroke-width="0.8" transform="rotate(337.5,70,70)"/>
+            <circle cx="70" cy="70" r="14" fill="#f5c842" stroke="#c4a020" stroke-width="1.5"/>
+            <circle cx="70" cy="70" r="8" fill="#e8a820" stroke="#c4a020" stroke-width="1"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">14</div>
+          <h3>Your Lotus is Complete!</h3>
+          <p>Place your finished lotus flower on a table and admire the layers. The golden center represents the lotus's seed pod. Try making several in different colors and arranging them as a centerpiece. The lotus is a symbol of <strong>purity, beauty, and spiritual awakening</strong>.</p>
+          <div class="step-tip">Larger paper = more dramatic results! Try 30cm or even 40cm squares for a spectacular bloom.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-nav">
+      <button class="step-nav-btn prev" id="prevBtn" disabled>← Previous</button>
+      <button class="step-nav-btn next" id="nextBtn">Next Step <span>→</span></button>
+    </div>
+
+    <div style="text-align:center; margin-top:48px;">
+      <a href="index.html#lessons" class="btn btn-secondary">← Back to All Lessons</a>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <svg width="24" height="24" viewBox="0 0 36 36" fill="none">
+          <polygon points="18,2 34,18 18,34 2,18" fill="#e8f4f0" stroke="#5ab99a" stroke-width="1.5"/>
+          <polygon points="18,2 34,18 18,18" fill="#5ab99a"/>
+          <polygon points="2,18 18,18 18,34" fill="#3da882"/>
+        </svg>
+        <span>Origami Dojo</span>
+      </div>
+      <p class="footer-copy">&copy; 2026 Origami Dojo. Fold freely.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

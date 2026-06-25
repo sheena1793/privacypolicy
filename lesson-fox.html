@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Origami Fox — Origami Dojo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+            <polygon points="18,2 34,18 18,34 2,18" fill="#e8f4f0" stroke="#2d8c6e" stroke-width="1.5"/>
+            <polygon points="18,2 34,18 18,18" fill="#2d8c6e"/>
+            <polygon points="2,18 18,18 18,34" fill="#5ab99a"/>
+          </svg>
+        </span>
+        <span class="logo-text">Origami Dojo</span>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="index.html#lessons" class="nav-link">Lessons</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="lesson-hero" style="background: linear-gradient(135deg, #fff4ec 0%, #fde8d4 100%);">
+    <div class="lesson-hero-inner">
+      <p class="breadcrumb"><a href="index.html">Home</a> › <a href="index.html#lessons">Lessons</a> › Origami Fox</p>
+      <h1 class="lesson-title">Origami Fox</h1>
+      <p style="color:var(--ink-light); font-size:1rem;">A cute fox face with pointy ears — great for kids and a wonderful first project.</p>
+      <div class="lesson-meta">
+        <span class="badge beginner">Beginner</span>
+        <span class="meta-item">7 steps</span>
+        <span class="meta-item">~8 minutes</span>
+        <span class="meta-item">One square sheet</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="lesson-content">
+
+    <div class="supplies-box">
+      <h3>What You Need</h3>
+      <ul class="supplies-list">
+        <li>One square sheet of paper (orange or red side up)</li>
+        <li>Optional: markers to draw the fox's face</li>
+        <li>A flat surface</li>
+      </ul>
+    </div>
+
+    <div class="steps-header">
+      <h2>Step-by-Step Instructions</h2>
+      <span class="step-counter" id="stepCounter">Step 1 of 7</span>
+    </div>
+
+    <div class="progress-bar-wrap">
+      <div class="progress-bar-fill" id="progressFill" style="width:14.3%"></div>
+    </div>
+
+    <!-- STEP 1 -->
+    <div class="step-card active-step">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background: linear-gradient(135deg,#fff4ec,#fde8d4);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <polygon points="70,10 130,70 70,130 10,70" fill="#e8834a" stroke="#c45e28" stroke-width="1.5"/>
+            <text x="70" y="78" text-anchor="middle" fill="#c45e28" font-size="10" font-weight="600">colored side up</text>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">1</div>
+          <h3>Start Diamond-Orientation, Colored Side Up</h3>
+          <p>Place your <strong>orange or red square paper</strong> on a flat surface, rotated 45° so it looks like a diamond with a corner pointing toward you. Place it with the <strong>colored side facing up</strong>.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 2 -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background: linear-gradient(135deg,#fff4ec,#fde8d4);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <polygon points="70,10 130,70 70,70 10,70" fill="#e8834a" stroke="#c45e28" stroke-width="1.5"/>
+            <line x1="10" y1="70" x2="130" y2="70" stroke="#c45e28" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <path d="M70 130 Q50 100 70 70" stroke="#f5c842" stroke-width="1.5" fill="none"/>
+            <polygon points="70,70 64,82 76,82" fill="#f5c842"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">2</div>
+          <h3>Fold Bottom Corner to Top Corner</h3>
+          <p>Bring the <strong>bottom corner up</strong> to meet the top corner. You now have a triangle with the fold at the top and the opening at the bottom. Crease firmly along the bottom edge.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 3 -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background: linear-gradient(135deg,#fff4ec,#fde8d4);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- triangle -->
+            <polygon points="10,100 130,100 70,30" fill="#e8834a" stroke="#c45e28" stroke-width="1.5"/>
+            <!-- left corner fold -->
+            <polygon points="10,100 60,100 50,70" fill="#f0a06a" opacity="0.8"/>
+            <line x1="10" y1="100" x2="50" y2="70" stroke="#c45e28" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <path d="M10 100 Q30 90 50 70" stroke="#f5c842" stroke-width="1.5" fill="none"/>
+            <polygon points="50,70 42,80 55,82" fill="#f5c842"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">3</div>
+          <h3>Fold Left Corner Up (First Ear)</h3>
+          <p>You have a triangle pointing up. Take the <strong>bottom-left corner</strong> and fold it upward toward the top of the triangle, aiming for about two-thirds of the way up the left edge. This will form the left ear. Crease sharply.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 4 -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background: linear-gradient(135deg,#fff4ec,#fde8d4);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <polygon points="10,100 130,100 70,30" fill="#e8834a" stroke="#c45e28" stroke-width="1.5"/>
+            <!-- both ear folds -->
+            <polygon points="10,100 60,100 50,70" fill="#f0a06a" opacity="0.8"/>
+            <polygon points="130,100 80,100 90,70" fill="#f0a06a" opacity="0.8"/>
+            <line x1="10" y1="100" x2="50" y2="70" stroke="#c45e28" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <line x1="130" y1="100" x2="90" y2="70" stroke="#c45e28" stroke-width="1.5" stroke-dasharray="5,3"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">4</div>
+          <h3>Fold Right Corner Up (Second Ear)</h3>
+          <p>Mirror the previous step: take the <strong>bottom-right corner</strong> and fold it upward along the right edge, to the same height as the left ear. The fox's two pointy ears should now be symmetrical.</p>
+          <div class="step-tip">Tip: Hold both ears together and check they match. Adjust either fold until they look even.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 5 -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background: linear-gradient(135deg,#fff4ec,#fde8d4);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- fox head shape -->
+            <polygon points="50,70 130,100 90,70" fill="#f0a06a" opacity="0.8"/>
+            <polygon points="10,100 60,100 50,70" fill="#f0a06a" opacity="0.8"/>
+            <polygon points="10,100 130,100 70,30" fill="#e8834a" stroke="#c45e28" stroke-width="1.5"/>
+            <!-- chin fold -->
+            <polygon points="30,100 110,100 70,116" fill="#d4703a" opacity="0.8"/>
+            <line x1="30" y1="100" x2="110" y2="100" stroke="#c45e28" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <path d="M70 115 Q70 105 70 100" stroke="#f5c842" stroke-width="1.5" fill="none"/>
+            <polygon points="70,100 65,110 75,110" fill="#f5c842" opacity="0.5"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">5</div>
+          <h3>Fold Bottom Edge Up (Chin/Snout)</h3>
+          <p>Fold the <strong>bottom edge of the triangle upward</strong> about 1–1.5 cm. This creates the fox's chin/snout area. The fold goes across the full width. Crease firmly.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 6 -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background: linear-gradient(135deg,#fff4ec,#fde8d4);">
+          <svg viewBox="0 0 140 140" fill="none">
+            <!-- flip over suggestion -->
+            <polygon points="50,40 90,40 70,110" fill="#f0a06a" opacity="0.6" stroke="#c45e28" stroke-width="1.5"/>
+            <!-- ears on top -->
+            <polygon points="40,55 55,30 62,55" fill="#e8834a"/>
+            <polygon points="100,55 85,30 78,55" fill="#e8834a"/>
+            <text x="70" y="128" text-anchor="middle" fill="#c45e28" font-size="9">flip over</text>
+            <path d="M90 15 Q110 20 90 30" stroke="#c45e28" stroke-width="1.5" fill="none" stroke-dasharray="3,2"/>
+            <polygon points="90,30 87,22 95,24" fill="#c45e28"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">6</div>
+          <h3>Flip the Fox Over</h3>
+          <p>Carefully <strong>flip the model over</strong> so the back side is now facing you. You should see a nice fox face shape with two pointy ears at the top. The white/plain side of the folded edges may show slightly — that's normal and part of the design.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 7 -->
+    <div class="step-card">
+      <div class="step-card-inner">
+        <div class="step-diagram" style="background: linear-gradient(135deg,#fff4ec,#fde8d4);">
+          <svg viewBox="0 0 140 150" fill="none">
+            <!-- completed fox face -->
+            <polygon points="30,115 70,30 110,115" fill="#e8834a" stroke="#c45e28" stroke-width="1.5"/>
+            <!-- ears -->
+            <polygon points="30,115 50,75 62,105" fill="#e8834a"/>
+            <polygon points="110,115 90,75 78,105" fill="#e8834a"/>
+            <!-- inner ear -->
+            <polygon points="38,108 52,82 60,102" fill="#f0a06a"/>
+            <polygon points="102,108 88,82 80,102" fill="#f0a06a"/>
+            <!-- snout area -->
+            <polygon points="45,115 70,105 95,115 70,128" fill="#f0a06a"/>
+            <!-- nose -->
+            <polygon points="64,100 70,93 76,100 70,104" fill="#1a1a1a"/>
+            <!-- eyes -->
+            <ellipse cx="54" cy="88" rx="5" ry="6" fill="#1a1a1a"/>
+            <ellipse cx="86" cy="88" rx="5" ry="6" fill="#1a1a1a"/>
+            <circle cx="56" cy="86" r="2" fill="white"/>
+            <circle cx="88" cy="86" r="2" fill="white"/>
+            <!-- whiskers -->
+            <line x1="72" y1="105" x2="95" y2="100" stroke="#1a1a1a" stroke-width="1"/>
+            <line x1="72" y1="108" x2="96" y2="108" stroke="#1a1a1a" stroke-width="1"/>
+            <line x1="68" y1="105" x2="45" y2="100" stroke="#1a1a1a" stroke-width="1"/>
+            <line x1="68" y1="108" x2="44" y2="108" stroke="#1a1a1a" stroke-width="1"/>
+          </svg>
+        </div>
+        <div class="step-info">
+          <div class="step-number">7</div>
+          <h3>Draw the Fox's Face!</h3>
+          <p>Your origami fox face is complete! Use a <strong>black marker</strong> to add two oval eyes, a triangular nose, and whiskers on either side of the snout. Add a small smile below the nose. You can also color the inner ears with a lighter orange or pink.</p>
+          <div class="step-tip">Try making a whole family of foxes in different sizes! The same steps work on any size square paper.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-nav">
+      <button class="step-nav-btn prev" id="prevBtn" disabled>← Previous</button>
+      <button class="step-nav-btn next" id="nextBtn">Next Step <span>→</span></button>
+    </div>
+
+    <div style="text-align:center; margin-top:48px;">
+      <a href="index.html#lessons" class="btn btn-secondary">← Back to All Lessons</a>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <svg width="24" height="24" viewBox="0 0 36 36" fill="none">
+          <polygon points="18,2 34,18 18,34 2,18" fill="#e8f4f0" stroke="#5ab99a" stroke-width="1.5"/>
+          <polygon points="18,2 34,18 18,18" fill="#5ab99a"/>
+          <polygon points="2,18 18,18 18,34" fill="#3da882"/>
+        </svg>
+        <span>Origami Dojo</span>
+      </div>
+      <p class="footer-copy">&copy; 2026 Origami Dojo. Fold freely.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

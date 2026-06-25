@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Origami Dojo — Learn the Art of Paper Folding</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+            <polygon points="18,2 34,18 18,34 2,18" fill="#e8f4f0" stroke="#2d8c6e" stroke-width="1.5"/>
+            <polygon points="18,2 34,18 18,18" fill="#2d8c6e"/>
+            <polygon points="2,18 18,18 18,34" fill="#5ab99a"/>
+          </svg>
+        </span>
+        <span class="logo-text">Origami Dojo</span>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="#lessons" class="nav-link">Lessons</a>
+        <a href="#about" class="nav-link">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-tagline">The Art of Paper Folding</p>
+      <h1 class="hero-title">Fold Your Way<br/>to Mastery</h1>
+      <p class="hero-sub">Step-by-step origami lessons for beginners and beyond. No scissors. No glue. Just paper and patience.</p>
+      <a href="#lessons" class="btn btn-primary">Start Folding</a>
+    </div>
+    <div class="hero-art">
+      <svg class="hero-crane" viewBox="0 0 220 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Crane body -->
+        <polygon points="110,30 180,110 110,95 40,110" fill="#2d8c6e" opacity="0.9"/>
+        <!-- Wings -->
+        <polygon points="40,110 110,95 60,155" fill="#5ab99a"/>
+        <polygon points="180,110 110,95 160,155" fill="#3da882"/>
+        <!-- Tail -->
+        <polygon points="110,95 95,140 125,140" fill="#1a6b52"/>
+        <!-- Head/neck -->
+        <polygon points="110,30 130,60 110,55 90,60" fill="#3da882"/>
+        <circle cx="133" cy="57" r="5" fill="#1a6b52"/>
+      </svg>
+      <!-- Floating paper squares -->
+      <div class="floating-paper p1"></div>
+      <div class="floating-paper p2"></div>
+      <div class="floating-paper p3"></div>
+    </div>
+  </section>
+
+  <!-- DIFFICULTY FILTERS -->
+  <section class="filter-bar">
+    <div class="container">
+      <span class="filter-label">Filter by level:</span>
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="beginner">Beginner</button>
+      <button class="filter-btn" data-filter="intermediate">Intermediate</button>
+      <button class="filter-btn" data-filter="advanced">Advanced</button>
+    </div>
+  </section>
+
+  <!-- LESSONS GRID -->
+  <section id="lessons" class="lessons-section">
+    <div class="container">
+      <h2 class="section-title">Choose a Project</h2>
+      <div class="lessons-grid" id="lessonsGrid">
+
+        <a href="lesson-crane.html" class="lesson-card" data-level="intermediate">
+          <div class="card-art crane-art">
+            <svg viewBox="0 0 120 100" fill="none">
+              <polygon points="60,10 100,60 60,50 20,60" fill="#2d8c6e"/>
+              <polygon points="20,60 60,50 35,85" fill="#5ab99a"/>
+              <polygon points="100,60 60,50 85,85" fill="#3da882"/>
+              <polygon points="60,50 52,75 68,75" fill="#1a6b52"/>
+              <polygon points="60,10 72,32 60,28 48,32" fill="#3da882"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <span class="badge intermediate">Intermediate</span>
+            <h3>Paper Crane</h3>
+            <p>The most iconic origami model. A symbol of peace and good luck.</p>
+            <div class="card-meta">
+              <span class="meta-item">12 steps</span>
+              <span class="meta-item">~20 min</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="lesson-boat.html" class="lesson-card" data-level="beginner">
+          <div class="card-art boat-art">
+            <svg viewBox="0 0 120 100" fill="none">
+              <polygon points="20,65 60,40 100,65" fill="#5ab99a"/>
+              <rect x="30" y="65" width="60" height="15" rx="2" fill="#3da882"/>
+              <rect x="55" y="25" width="3" height="30" fill="#1a6b52"/>
+              <polygon points="58,25 80,38 58,45" fill="#2d8c6e"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <span class="badge beginner">Beginner</span>
+            <h3>Paper Boat</h3>
+            <p>A classic that actually floats! Perfect for your very first fold.</p>
+            <div class="card-meta">
+              <span class="meta-item">8 steps</span>
+              <span class="meta-item">~5 min</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="lesson-fox.html" class="lesson-card" data-level="beginner">
+          <div class="card-art fox-art">
+            <svg viewBox="0 0 120 100" fill="none">
+              <polygon points="60,15 85,45 60,55 35,45" fill="#e8834a"/>
+              <polygon points="35,45 60,55 30,80" fill="#f0a06a"/>
+              <polygon points="85,45 60,55 90,80" fill="#d4703a"/>
+              <polygon points="60,55 52,78 68,78" fill="#c45e28"/>
+              <!-- ears -->
+              <polygon points="38,45 20,20 52,40" fill="#e8834a"/>
+              <polygon points="82,45 100,20 68,40" fill="#e8834a"/>
+              <!-- eyes -->
+              <circle cx="50" cy="48" r="3" fill="#1a1a1a"/>
+              <circle cx="70" cy="48" r="3" fill="#1a1a1a"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <span class="badge beginner">Beginner</span>
+            <h3>Origami Fox</h3>
+            <p>A cute fox face with pointy ears. Great for kids and beginners.</p>
+            <div class="card-meta">
+              <span class="meta-item">7 steps</span>
+              <span class="meta-item">~8 min</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="lesson-lotus.html" class="lesson-card" data-level="intermediate">
+          <div class="card-art lotus-art">
+            <svg viewBox="0 0 120 100" fill="none">
+              <!-- petals -->
+              <ellipse cx="60" cy="40" rx="10" ry="20" fill="#e87fa0" transform="rotate(0,60,60)"/>
+              <ellipse cx="60" cy="40" rx="10" ry="20" fill="#e87fa0" opacity="0.85" transform="rotate(45,60,60)"/>
+              <ellipse cx="60" cy="40" rx="10" ry="20" fill="#e87fa0" opacity="0.85" transform="rotate(90,60,60)"/>
+              <ellipse cx="60" cy="40" rx="10" ry="20" fill="#e87fa0" opacity="0.85" transform="rotate(135,60,60)"/>
+              <ellipse cx="60" cy="40" rx="10" ry="20" fill="#e87fa0" opacity="0.85" transform="rotate(180,60,60)"/>
+              <ellipse cx="60" cy="40" rx="10" ry="20" fill="#e87fa0" opacity="0.85" transform="rotate(225,60,60)"/>
+              <ellipse cx="60" cy="40" rx="10" ry="20" fill="#e87fa0" opacity="0.85" transform="rotate(270,60,60)"/>
+              <ellipse cx="60" cy="40" rx="10" ry="20" fill="#e87fa0" opacity="0.85" transform="rotate(315,60,60)"/>
+              <circle cx="60" cy="60" r="12" fill="#f5c842"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <span class="badge intermediate">Intermediate</span>
+            <h3>Lotus Flower</h3>
+            <p>A beautiful multi-petal flower that makes a stunning decoration.</p>
+            <div class="card-meta">
+              <span class="meta-item">14 steps</span>
+              <span class="meta-item">~25 min</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="lesson-star.html" class="lesson-card" data-level="beginner">
+          <div class="card-art star-art">
+            <svg viewBox="0 0 120 100" fill="none">
+              <polygon points="60,10 68,38 98,38 74,55 83,83 60,66 37,83 46,55 22,38 52,38" fill="#f5c842"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <span class="badge beginner">Beginner</span>
+            <h3>Lucky Star</h3>
+            <p>Fold tiny puffed-up stars from strips of paper. Endlessly satisfying.</p>
+            <div class="card-meta">
+              <span class="meta-item">6 steps</span>
+              <span class="meta-item">~5 min</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="lesson-dragon.html" class="lesson-card" data-level="advanced">
+          <div class="card-art dragon-art">
+            <svg viewBox="0 0 120 100" fill="none">
+              <!-- dragon body -->
+              <polygon points="60,20 90,50 70,55 80,80 60,65 40,80 50,55 30,50" fill="#7c3aed"/>
+              <!-- head -->
+              <polygon points="60,20 75,35 60,30 45,35" fill="#9055f7"/>
+              <!-- wings -->
+              <polygon points="30,50 10,30 45,48" fill="#a775fa" opacity="0.8"/>
+              <polygon points="90,50 110,30 75,48" fill="#a775fa" opacity="0.8"/>
+              <!-- horns -->
+              <line x1="55" y1="22" x2="48" y2="8" stroke="#7c3aed" stroke-width="2"/>
+              <line x1="65" y1="22" x2="72" y2="8" stroke="#7c3aed" stroke-width="2"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <span class="badge advanced">Advanced</span>
+            <h3>Dragon</h3>
+            <p>A complex and rewarding model with wings, claws, and a dramatic tail.</p>
+            <div class="card-meta">
+              <span class="meta-item">28 steps</span>
+              <span class="meta-item">~60 min</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TIPS SECTION -->
+  <section class="tips-section">
+    <div class="container">
+      <h2 class="section-title">Before You Begin</h2>
+      <div class="tips-grid">
+        <div class="tip-card">
+          <div class="tip-icon">
+            <svg viewBox="0 0 40 40" fill="none" width="40" height="40">
+              <rect x="8" y="8" width="24" height="24" rx="2" fill="#e8f4f0" stroke="#2d8c6e" stroke-width="1.5"/>
+              <line x1="14" y1="20" x2="26" y2="20" stroke="#2d8c6e" stroke-width="2"/>
+              <line x1="20" y1="14" x2="20" y2="26" stroke="#2d8c6e" stroke-width="2"/>
+            </svg>
+          </div>
+          <h4>Use Square Paper</h4>
+          <p>Most origami requires a perfect square. Kami paper or printer paper trimmed to a square both work well.</p>
+        </div>
+        <div class="tip-card">
+          <div class="tip-icon">
+            <svg viewBox="0 0 40 40" fill="none" width="40" height="40">
+              <path d="M8 32 L20 8 L32 32" stroke="#2d8c6e" stroke-width="1.5" fill="#e8f4f0"/>
+              <line x1="12" y1="24" x2="28" y2="24" stroke="#2d8c6e" stroke-width="2"/>
+            </svg>
+          </div>
+          <h4>Crease Sharply</h4>
+          <p>Use your fingernail or a bone folder to get crisp, precise folds. Accuracy in early steps prevents problems later.</p>
+        </div>
+        <div class="tip-card">
+          <div class="tip-icon">
+            <svg viewBox="0 0 40 40" fill="none" width="40" height="40">
+              <circle cx="20" cy="20" r="12" fill="#e8f4f0" stroke="#2d8c6e" stroke-width="1.5"/>
+              <path d="M15 20 Q20 14 25 20 Q20 26 15 20Z" fill="#2d8c6e"/>
+            </svg>
+          </div>
+          <h4>Work Slowly</h4>
+          <p>Read each step fully before folding. Rushing is the #1 cause of mistakes. Take your time — it's meditative!</p>
+        </div>
+        <div class="tip-card">
+          <div class="tip-icon">
+            <svg viewBox="0 0 40 40" fill="none" width="40" height="40">
+              <circle cx="20" cy="20" r="12" fill="#e8f4f0" stroke="#2d8c6e" stroke-width="1.5"/>
+              <text x="20" y="25" text-anchor="middle" fill="#2d8c6e" font-size="14" font-weight="bold">↺</text>
+            </svg>
+          </div>
+          <h4>Practice Makes Perfect</h4>
+          <p>Your first attempt may not be perfect, and that's okay. Fold the same model three times to really learn it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="about-section">
+    <div class="container about-inner">
+      <div class="about-text">
+        <h2>About Origami</h2>
+        <p>Origami (折り紙) is the Japanese art of paper folding. The word combines <em>oru</em> (to fold) and <em>kami</em> (paper). While paper folding existed in China as early as the 1st or 2nd century CE, it became a refined art form in Japan around the 6th century.</p>
+        <p>Today, origami is practiced worldwide — not just as an art form but as therapy, education, mathematics, and even engineering. From nano-scale surgical tools to NASA's space telescope, the principles of origami inspire real-world innovation.</p>
+        <p>All you need to start is a single sheet of paper.</p>
+      </div>
+      <div class="about-kanji">
+        <span>折</span>
+        <span>り</span>
+        <span>紙</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <svg width="24" height="24" viewBox="0 0 36 36" fill="none">
+          <polygon points="18,2 34,18 18,34 2,18" fill="#e8f4f0" stroke="#5ab99a" stroke-width="1.5"/>
+          <polygon points="18,2 34,18 18,18" fill="#5ab99a"/>
+          <polygon points="2,18 18,18 18,34" fill="#3da882"/>
+        </svg>
+        <span>Origami Dojo</span>
+      </div>
+      <p class="footer-copy">&copy; 2026 Origami Dojo. Fold freely.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
